@@ -1,0 +1,47 @@
+{
+  "manifest_version": 3,
+  "name": "Site Cooldown",
+  "short_name": "Cooldown",
+  "version": "1.0.0",
+  "description": "Stop getting addicted to websites. Extension puts site on cooldown (temporarily blocks) after you visit it.",
+  "minimum_chrome_version": "111",
+  "permissions": [
+    "alarms",
+    "declarativeNetRequestWithHostAccess",
+    "storage",
+    "tabs",
+    "webNavigation"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "service-worker.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Site Cooldown",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["blocked.html", "blocked.js", "common.css"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

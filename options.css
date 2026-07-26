@@ -1,0 +1,33 @@
+.page { max-width: 1050px; margin: 0 auto; padding: 36px 24px 70px; }
+header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 24px; }
+h1 { margin: 0 0 5px; font-size: 32px; }
+h2 { margin: 0 0 15px; font-size: 19px; }
+p { margin: 0; }
+.section { padding: 22px; margin-top: 18px; }
+.section-heading { display: flex; justify-content: space-between; align-items: flex-start; gap: 18px; }
+.duration-grid { display: grid; grid-template-columns: repeat(2, minmax(260px, 1fr)); gap: 18px; }
+fieldset { margin: 0; border: 1px solid var(--line); border-radius: 10px; padding: 12px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+legend { padding: 0 6px; color: var(--muted); font-weight: 700; }
+label { display: grid; gap: 5px; color: var(--muted); font-size: 12px; font-weight: 650; }
+.actions, .site-actions { display: flex; align-items: center; gap: 10px; margin-top: 15px; }
+.add-form { display: grid; grid-template-columns: 1fr auto; gap: 10px; }
+.note { margin-top: 10px; }
+code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+#addMessage { min-height: 20px; margin-top: 8px; }
+.site-list { display: grid; gap: 13px; margin-top: 18px; }
+.site-row { border: 1px solid var(--line); border-radius: 12px; padding: 16px; }
+.site-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+.toggle-label { display: flex; grid: none; align-items: center; gap: 8px; color: var(--text); font-size: 14px; }
+.site-fields { display: grid; grid-template-columns: minmax(220px, 1.3fr) 1fr 1fr; gap: 13px; align-items: end; }
+.host-field { align-self: stretch; }
+.host-field input { margin-top: auto; }
+.site-actions { justify-content: flex-end; flex-wrap: wrap; }
+.row-message { margin-right: auto; }
+.empty { text-align: center; padding: 30px 10px 14px; }
+
+@media (max-width: 760px) {
+  .page { padding: 22px 14px 50px; }
+  .duration-grid, .site-fields { grid-template-columns: 1fr; }
+  .add-form { grid-template-columns: 1fr; }
+  .section-heading { align-items: center; }
+}

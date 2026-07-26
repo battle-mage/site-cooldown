@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Site Cooldown</title>
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="popup">
+    <div class="heading">
+      <div>
+        <h1>Site Cooldown</h1>
+        <div id="host" class="muted host">Checking current tab…</div>
+      </div>
+      <span id="status" class="status-pill ready">—</span>
+    </div>
+    <div id="details" class="details muted"></div>
+    <div id="error" class="error"></div>
+    <div class="buttons">
+      <button id="addCurrent" class="button" hidden>Add this site</button>
+      <button id="reset" class="button secondary" hidden>Reset timer</button>
+      <button id="settings" class="button secondary">Settings</button>
+    </div>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>

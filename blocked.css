@@ -1,0 +1,9 @@
+body { min-height: 100vh; display: grid; place-items: center; padding: 24px; }
+.block-card { width: min(540px, 100%); padding: 38px; text-align: center; }
+.clock-mark { width: 58px; height: 58px; margin: 0 auto 14px; border: 6px solid color-mix(in srgb, var(--accent) 25%, var(--line)); border-top-color: var(--accent); border-radius: 50%; position: relative; }
+.clock-mark::after { content: ""; position: absolute; width: 5px; height: 17px; background: var(--accent); border-radius: 3px; left: 21px; top: 8px; transform-origin: 50% 15px; transform: rotate(35deg); }
+h1 { font-size: 28px; margin: 18px 0 8px; }
+p { margin: 0; }
+.countdown { font: 700 46px/1.1 ui-monospace, SFMono-Regular, Consolas, monospace; letter-spacing: -2px; margin: 30px 0; }
+.buttons { display: flex; justify-content: center; gap: 10px; }
+#error { min-height: 20px; margin-top: 15px; }

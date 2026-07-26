@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Site Cooldown settings</title>
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main class="page">
+    <header>
+      <div>
+        <h1>Site Cooldown</h1>
+        <p class="muted">Browse a listed site for a fixed window, then block it for a cooldown period.</p>
+      </div>
+    </header>
+
+    <section class="card section">
+      <h2>Defaults for new sites</h2>
+      <div class="duration-grid">
+        <fieldset>
+          <legend>Explore time</legend>
+          <label>Hours <input id="defaultExploreHours" type="number" min="0" max="8760" step="1"></label>
+          <label>Minutes <input id="defaultExploreMinutes" type="number" min="0" max="59" step="1"></label>
+        </fieldset>
+        <fieldset>
+          <legend>Cooldown time</legend>
+          <label>Hours <input id="defaultCooldownHours" type="number" min="0" max="8760" step="1"></label>
+          <label>Minutes <input id="defaultCooldownMinutes" type="number" min="0" max="59" step="1"></label>
+        </fieldset>
+      </div>
+      <div class="actions">
+        <button id="saveDefaults" class="button">Save defaults</button>
+        <span id="defaultMessage" class="muted" role="status"></span>
+      </div>
+    </section>
+
+    <section class="card section">
+      <h2>Add a website</h2>
+      <form id="addSiteForm" class="add-form">
+        <input id="siteInput" type="text" placeholder="example.com or https://example.com/path" autocomplete="off" required>
+        <button class="button" type="submit">Add site</button>
+      </form>
+      <p class="muted note">A hostname rule includes all of its subdomains. For example, <code>reddit.com</code> also covers <code>www.reddit.com</code>. Parent and child rules cannot overlap.</p>
+      <p id="addMessage" class="error" role="alert"></p>
+    </section>
+
+    <section class="card section">
+      <div class="section-heading">
+        <div>
+          <h2>Website rules</h2>
+          <p class="muted">Time changes apply to the next browsing session. Use Reset timer to end the current cycle.</p>
+        </div>
+        <button id="refresh" class="button secondary small" type="button">Refresh</button>
+      </div>
+      <div id="emptyState" class="empty muted">No websites have been added.</div>
+      <div id="siteList" class="site-list"></div>
+    </section>
+  </main>
+
+  <template id="siteRowTemplate">
+    <article class="site-row">
+      <div class="site-top">
+        <label class="toggle-label"><input class="enabled" type="checkbox"> Enabled</label>
+        <span class="status-pill status"></span>
+      </div>
+      <div class="site-fields">
+        <label class="host-field">Website
+          <input class="host" type="text" autocomplete="off">
+        </label>
+        <fieldset>
+          <legend>Explore time</legend>
+          <label>Hours <input class="explore-hours" type="number" min="0" max="8760" step="1"></label>
+          <label>Minutes <input class="explore-minutes" type="number" min="0" max="59" step="1"></label>
+        </fieldset>
+        <fieldset>
+          <legend>Cooldown time</legend>
+          <label>Hours <input class="cooldown-hours" type="number" min="0" max="8760" step="1"></label>
+          <label>Minutes <input class="cooldown-minutes" type="number" min="0" max="59" step="1"></label>
+        </fieldset>
+      </div>
+      <div class="site-actions">
+        <span class="row-message muted" role="status"></span>
+        <button class="save button small" type="button">Save</button>
+        <button class="reset button secondary small" type="button">Reset timer</button>
+        <button class="remove button danger small" type="button">Remove</button>
+      </div>
+    </article>
+  </template>
+
+  <script src="options.js"></script>
+</body>
+</html>

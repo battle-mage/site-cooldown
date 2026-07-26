@@ -1,0 +1,8 @@
+body { width: 360px; min-height: 190px; background: var(--panel); }
+.popup { padding: 17px; }
+.heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+h1 { margin: 0 0 4px; font-size: 18px; }
+.host { max-width: 220px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.details { min-height: 48px; margin-top: 18px; font-size: 15px; }
+#error { min-height: 18px; margin-top: 4px; }
+.buttons { display: flex; gap: 8px; justify-content: flex-end; margin-top: 13px; }

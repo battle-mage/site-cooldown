@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Website on cooldown</title>
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="blocked.css">
+</head>
+<body>
+  <main class="block-card card">
+    <div class="clock-mark" aria-hidden="true"><span></span></div>
+    <span class="status-pill cooldown">On cooldown</span>
+    <h1 id="title">Website temporarily blocked</h1>
+    <p id="description" class="muted">Checking the remaining cooldown time…</p>
+    <div id="countdown" class="countdown">--:--:--</div>
+    <div class="buttons">
+      <button id="continue" class="button" disabled>Open website</button>
+      <button id="settings" class="button secondary">Settings</button>
+    </div>
+    <p id="error" class="error"></p>
+  </main>
+  <script src="blocked.js"></script>
+</body>
+</html>
